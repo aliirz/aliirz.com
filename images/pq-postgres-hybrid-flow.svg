@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2740"/></marker></defs>
+<rect width="1200" height="640" fill="#f0f0f0"/>
+<text x="60" y="68" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e2740">What X25519MLKEM768 sends and keeps</text>
+<rect x="60" y="110" width="330" height="120" rx="10" fill="#ffffff" stroke="#0c101a" stroke-width="2.5"/>
+<text x="225.0" y="146" text-anchor="middle" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e2740">Client key share</text>
+<text x="225.0" y="174" text-anchor="middle" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="16" font-weight="500" fill="#1e2740">ML-KEM-768 key: 1,184 B</text>
+<text x="225.0" y="202" text-anchor="middle" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="16" font-weight="500" fill="#1e2740">X25519 share:    32 B</text>
+<rect x="810" y="110" width="330" height="120" rx="10" fill="#ffffff" stroke="#0c101a" stroke-width="2.5"/>
+<text x="975.0" y="146" text-anchor="middle" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e2740">Server key share</text>
+<text x="975.0" y="174" text-anchor="middle" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="16" font-weight="500" fill="#1e2740">ML-KEM ciphertext: 1,088 B</text>
+<text x="975.0" y="202" text-anchor="middle" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="16" font-weight="500" fill="#1e2740">X25519 share:        32 B</text>
+<line x1="390" y1="150" x2="806" y2="150" stroke="#1e2740" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="598" y="138" text-anchor="middle" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#6a6d76">ClientHello</text>
+<line x1="810" y1="200" x2="394" y2="200" stroke="#1e2740" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="602" y="225" text-anchor="middle" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#6a6d76">ServerHello</text>
+<rect x="130" y="300" width="380" height="96" rx="10" fill="#1e2740" stroke="#0c101a" stroke-width="2.5"/>
+<text x="320.0" y="336" text-anchor="middle" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">ML-KEM shared secret</text>
+<text x="320.0" y="364" text-anchor="middle" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="16" font-weight="500" fill="#ffffff">32 B, lattice problem</text>
+<rect x="690" y="300" width="380" height="96" rx="10" fill="#1e2740" stroke="#0c101a" stroke-width="2.5"/>
+<text x="880.0" y="336" text-anchor="middle" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">X25519 shared secret</text>
+<text x="880.0" y="364" text-anchor="middle" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="16" font-weight="500" fill="#ffffff">32 B, elliptic curve</text>
+<text x="600" y="256" text-anchor="middle" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1e2740">Each side computes both secrets</text>
+<line x1="470" y1="266" x2="360" y2="297" stroke="#1e2740" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="730" y1="266" x2="840" y2="297" stroke="#1e2740" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="410" y="460" width="380" height="96" rx="10" fill="#533feb" stroke="#0c101a" stroke-width="2.5"/>
+<text x="600.0" y="496" text-anchor="middle" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">64 B concatenated</text>
+<text x="600.0" y="524" text-anchor="middle" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="16" font-weight="500" fill="#ffffff">into TLS 1.3 key schedule</text>
+<line x1="320" y1="396" x2="520" y2="456" stroke="#1e2740" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="880" y1="396" x2="680" y2="456" stroke="#1e2740" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="60" y="610" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#6a6d76">Source: RFC 10024, sections 4.1 to 4.3. Reading the session needs both 32-byte secrets.</text>
+</svg>
