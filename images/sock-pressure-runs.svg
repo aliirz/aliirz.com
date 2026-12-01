@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
+<rect width="1200" height="640" fill="#f0f0f0"/>
+<text x="60" y="66" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e2740">iperf3 receive throughput, 15 s per run, 3 runs each</text>
+<text x="60" y="100" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#6a6d76">Receiver always in cgroup sockp-test. Churn = random reads over a 600 MB mmap with memory.max=200M.</text>
+<line x1="520.0" y1="130" x2="520.0" y2="560" stroke="#1e2740" stroke-opacity="0.12"/>
+<text x="520.0" y="582" text-anchor="middle" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#6a6d76">0</text>
+<line x1="600.0" y1="130" x2="600.0" y2="560" stroke="#1e2740" stroke-opacity="0.12"/>
+<text x="600.0" y="582" text-anchor="middle" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#6a6d76">10</text>
+<line x1="680.0" y1="130" x2="680.0" y2="560" stroke="#1e2740" stroke-opacity="0.12"/>
+<text x="680.0" y="582" text-anchor="middle" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#6a6d76">20</text>
+<line x1="760.0" y1="130" x2="760.0" y2="560" stroke="#1e2740" stroke-opacity="0.12"/>
+<text x="760.0" y="582" text-anchor="middle" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#6a6d76">30</text>
+<line x1="840.0" y1="130" x2="840.0" y2="560" stroke="#1e2740" stroke-opacity="0.12"/>
+<text x="840.0" y="582" text-anchor="middle" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#6a6d76">40</text>
+<line x1="920.0" y1="130" x2="920.0" y2="560" stroke="#1e2740" stroke-opacity="0.12"/>
+<text x="920.0" y="582" text-anchor="middle" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#6a6d76">50</text>
+<line x1="1000.0" y1="130" x2="1000.0" y2="560" stroke="#1e2740" stroke-opacity="0.12"/>
+<text x="1000.0" y="582" text-anchor="middle" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#6a6d76">60</text>
+<line x1="1080.0" y1="130" x2="1080.0" y2="560" stroke="#1e2740" stroke-opacity="0.12"/>
+<text x="1080.0" y="582" text-anchor="middle" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#6a6d76">70</text>
+<text x="1080.0" y="604" text-anchor="end" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#6a6d76">Gbit/s</text>
+<text x="60" y="210" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#1e2740">No churn</text>
+<rect x="520" y="140" width="498.8" height="30" fill="#6a6d76"/>
+<text x="1028.8" y="161" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1e2740">62.4</text>
+<text x="506" y="161" text-anchor="end" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" fill="#6a6d76">0% clamped</text>
+<rect x="520" y="180" width="499.8" height="30" fill="#6a6d76"/>
+<text x="1029.8" y="201" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1e2740">62.5</text>
+<text x="506" y="201" text-anchor="end" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" fill="#6a6d76">0% clamped</text>
+<rect x="520" y="220" width="520.4" height="30" fill="#6a6d76"/>
+<text x="1050.4" y="241" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1e2740">65.1</text>
+<text x="506" y="241" text-anchor="end" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" fill="#6a6d76">0% clamped</text>
+<text x="60" y="352" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#1e2740">Churn in another cgroup</text>
+<rect x="520" y="282" width="510.1" height="30" fill="#6a6d76"/>
+<text x="1040.1" y="303" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1e2740">63.8</text>
+<text x="506" y="303" text-anchor="end" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" fill="#6a6d76">0% clamped</text>
+<rect x="520" y="322" width="505.0" height="30" fill="#6a6d76"/>
+<text x="1035.0" y="343" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1e2740">63.1</text>
+<text x="506" y="343" text-anchor="end" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" fill="#6a6d76">0% clamped</text>
+<rect x="520" y="362" width="500.9" height="30" fill="#6a6d76"/>
+<text x="1030.9" y="383" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1e2740">62.6</text>
+<text x="506" y="383" text-anchor="end" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" fill="#6a6d76">0% clamped</text>
+<text x="60" y="494" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#1e2740">Churn in the receiver's cgroup</text>
+<rect x="520" y="424" width="222.6" height="30" fill="#533feb"/>
+<text x="752.6" y="445" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1e2740">27.8</text>
+<text x="506" y="445" text-anchor="end" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" fill="#6a6d76">89% clamped</text>
+<rect x="520" y="464" width="175.0" height="30" fill="#533feb"/>
+<text x="705.0" y="485" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1e2740">21.9</text>
+<text x="506" y="485" text-anchor="end" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" fill="#6a6d76">94% clamped</text>
+<rect x="520" y="504" width="345.0" height="30" fill="#533feb"/>
+<text x="875.0" y="525" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1e2740">43.1</text>
+<text x="506" y="525" text-anchor="end" font-family="JetBrains Mono, DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" fill="#6a6d76">68% clamped</text>
+<text x="60" y="626" font-family="Work Sans, Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#6a6d76">Source: my runs on a 6.12 kernel VM, 2026-12-01. "Clamped" = share of incoming segments seen by bpftrace while rcv_ssthresh = 4 * advmss.</text>
+</svg>
