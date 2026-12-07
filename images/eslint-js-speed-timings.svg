@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="756" viewBox="0 0 1200 756">
+<rect width="1200" height="756" fill="#f0f0f0"/>
+<text x="60" y="64" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e2740">Linting ESLint's own 744 files with 187 core rules</text>
+<text x="60" y="98" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#6a6d76">Median wall time of 7 interleaved runs. Node 24.22.1, 8 cores, Linux. Lower is faster.</text>
+<line x1="380.0" y1="120" x2="380.0" y2="626" stroke="#1e2740" stroke-opacity="0.12"/>
+<text x="380.0" y="652" text-anchor="middle" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#6a6d76">0 s</text>
+<line x1="544.7" y1="120" x2="544.7" y2="626" stroke="#1e2740" stroke-opacity="0.12"/>
+<text x="544.7" y="652" text-anchor="middle" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#6a6d76">2 s</text>
+<line x1="709.4" y1="120" x2="709.4" y2="626" stroke="#1e2740" stroke-opacity="0.12"/>
+<text x="709.4" y="652" text-anchor="middle" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#6a6d76">4 s</text>
+<line x1="874.1" y1="120" x2="874.1" y2="626" stroke="#1e2740" stroke-opacity="0.12"/>
+<text x="874.1" y="652" text-anchor="middle" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#6a6d76">6 s</text>
+<line x1="1038.8" y1="120" x2="1038.8" y2="626" stroke="#1e2740" stroke-opacity="0.12"/>
+<text x="1038.8" y="652" text-anchor="middle" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#6a6d76">8 s</text>
+<text x="364" y="159" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1e2740">ESLint 10.10.0</text>
+<rect x="380" y="130" width="648.5" height="42" fill="#6a6d76"/>
+<text x="1040.5" y="159" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e2740">7.88 s</text>
+<text x="364" y="221" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1e2740">ESLint 10.11.0</text>
+<rect x="380" y="192" width="625.0" height="42" fill="#6a6d76"/>
+<text x="1017.0" y="221" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e2740">7.59 s</text>
+<text x="364" y="283" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1e2740">ESLint 10.13.0</text>
+<rect x="380" y="254" width="600.1" height="42" fill="#6a6d76"/>
+<text x="992.1" y="283" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e2740">7.29 s</text>
+<text x="364" y="345" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1e2740">ESLint 10.16.0</text>
+<rect x="380" y="316" width="595.9" height="42" fill="#6a6d76"/>
+<text x="987.9" y="345" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e2740">7.24 s</text>
+<text x="364" y="407" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1e2740">ESLint main 2426fdb</text>
+<rect x="380" y="378" width="596.9" height="42" fill="#1e2740"/>
+<text x="988.9" y="407" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e2740">7.25 s</text>
+<text x="364" y="469" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1e2740">main, --concurrency=auto</text>
+<rect x="380" y="440" width="276.5" height="42" fill="#1e2740"/>
+<text x="668.5" y="469" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e2740">3.36 s</text>
+<text x="364" y="531" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1e2740">oxlint 1.96.0, 1 thread</text>
+<rect x="380" y="502" width="70.8" height="42" fill="#533feb"/>
+<text x="462.8" y="531" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e2740">0.86 s</text>
+<text x="364" y="593" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1e2740">oxlint 1.96.0, 8 threads</text>
+<rect x="380" y="564" width="47.8" height="42" fill="#533feb"/>
+<text x="439.8" y="593" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e2740">0.58 s</text>
+<text x="60" y="726" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" fill="#6a6d76">ESLint runs use --concurrency=off unless noted. Source: my runs on 2026-12-07.</text>
+</svg>
