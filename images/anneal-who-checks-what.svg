@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="712.8pt" height="398.016pt" viewBox="0 0 712.8 398.016" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T10:20:25.587064</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 398.016 
+L 712.8 398.016 
+L 712.8 0 
+L 0 0 
+z
+" style="fill: #f0f0f0"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 37.782 118.51243 
+L 195.138 118.51243 
+Q 201.834 118.51243 201.834 112.157516 
+L 201.834 74.028036 
+Q 201.834 67.673122 195.138 67.673122 
+L 37.782 67.673122 
+Q 31.086 67.673122 31.086 74.028036 
+L 31.086 112.157516 
+Q 31.086 118.51243 37.782 118.51243 
+z
+" clip-path="url(#p2a6f2a0e7b)" style="fill: #ffffff; stroke: #1e2740; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 37.782 187.357325 
+L 195.138 187.357325 
+Q 201.834 187.357325 201.834 181.002412 
+L 201.834 142.872931 
+Q 201.834 136.518018 195.138 136.518018 
+L 37.782 136.518018 
+Q 31.086 136.518018 31.086 142.872931 
+L 31.086 181.002412 
+Q 31.086 187.357325 37.782 187.357325 
+z
+" clip-path="url(#p2a6f2a0e7b)" style="fill: #ffffff; stroke: #1e2740; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 37.782 256.202221 
+L 195.138 256.202221 
+Q 201.834 256.202221 201.834 249.847307 
+L 201.834 211.717827 
+Q 201.834 205.362913 195.138 205.362913 
+L 37.782 205.362913 
+Q 31.086 205.362913 31.086 211.717827 
+L 31.086 249.847307 
+Q 31.086 256.202221 37.782 256.202221 
+z
+" clip-path="url(#p2a6f2a0e7b)" style="fill: #ffffff; stroke: #533feb; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 272.142 118.51243 
+L 451.818 118.51243 
+Q 458.514 118.51243 458.514 112.157516 
+L 458.514 74.028036 
+Q 458.514 67.673122 451.818 67.673122 
+L 272.142 67.673122 
+Q 265.446 67.673122 265.446 74.028036 
+L 265.446 112.157516 
+Q 265.446 118.51243 272.142 118.51243 
+z
+" clip-path="url(#p2a6f2a0e7b)" style="fill: #ffffff; stroke: #1e2740; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 272.142 219.131893 
+L 451.818 219.131893 
+Q 458.514 219.131893 458.514 212.776979 
+L 458.514 153.464454 
+Q 458.514 147.10954 451.818 147.10954 
+L 272.142 147.10954 
+Q 265.446 147.10954 265.446 153.464454 
+L 265.446 212.776979 
+Q 265.446 219.131893 272.142 219.131893 
+z
+" clip-path="url(#p2a6f2a0e7b)" style="fill: #ffffff; stroke: #1e2740; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 517.662 187.357325 
+L 675.018 187.357325 
+Q 681.714 187.357325 681.714 181.002412 
+L 681.714 121.689887 
+Q 681.714 115.334973 675.018 115.334973 
+L 517.662 115.334973 
+Q 510.966 115.334973 510.966 121.689887 
+L 510.966 181.002412 
+Q 510.966 187.357325 517.662 187.357325 
+z
+" clip-path="url(#p2a6f2a0e7b)" style="fill: #ffffff; stroke: #1e2740; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 202.158501 93.092776 
+Q 233.638104 93.092776 263.440657 93.092776 
+" clip-path="url(#p2a6f2a0e7b)" style="fill: none; stroke: #1e2740; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 257.840657 90.292776 
+L 263.440657 93.092776 
+L 257.840657 95.892776 
+z
+" clip-path="url(#p2a6f2a0e7b)" style="fill: #1e2740; stroke: #1e2740; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 361.98 118.924545 
+Q 361.98 132.017563 361.98 143.433529 
+" clip-path="url(#p2a6f2a0e7b)" style="fill: none; stroke: #1e2740; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 364.78 137.833529 
+L 361.98 143.433529 
+L 359.18 137.833529 
+z
+" clip-path="url(#p2a6f2a0e7b)" style="fill: #1e2740; stroke: #1e2740; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 202.125806 162.326353 
+Q 233.641087 168.557588 263.511168 174.463533 
+" clip-path="url(#p2a6f2a0e7b)" style="fill: none; stroke: #1e2740; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 258.560627 170.6305 
+L 263.511168 174.463533 
+L 257.474417 176.124146 
+z
+" clip-path="url(#p2a6f2a0e7b)" style="fill: #1e2740; stroke: #1e2740; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 201.937808 229.868641 
+Q 233.63973 213.571482 263.850144 198.04107 
+" clip-path="url(#p2a6f2a0e7b)" style="fill: none; stroke: #533feb; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 257.589546 198.111169 
+L 263.850144 198.04107 
+L 260.149864 203.091607 
+z
+" clip-path="url(#p2a6f2a0e7b)" style="fill: #533feb; stroke: #533feb; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 458.682517 182.333819 
+Q 484.74078 171.204921 509.256757 160.734698 
+" clip-path="url(#p2a6f2a0e7b)" style="fill: none; stroke: #1e2740; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 503.00704 160.359148 
+L 509.256757 160.734698 
+L 505.206487 165.509141 
+z
+" clip-path="url(#p2a6f2a0e7b)" style="fill: #1e2740; stroke: #1e2740; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 37.782 346.230161 
+L 675.018 346.230161 
+Q 681.714 346.230161 681.714 339.875248 
+L 681.714 296.450006 
+Q 681.714 290.095093 675.018 290.095093 
+L 37.782 290.095093 
+Q 31.086 290.095093 31.086 296.450006 
+L 31.086 339.875248 
+Q 31.086 346.230161 37.782 346.230161 
+z
+" clip-path="url(#p2a6f2a0e7b)" style="fill: #533feb; stroke: #533feb; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 116.46 256.611815 
+Q 116.46 271.560438 116.46 284.83201 
+" clip-path="url(#p2a6f2a0e7b)" style="fill: none; stroke: #533feb; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 119.26 279.23201 
+L 116.46 284.83201 
+L 113.66 279.23201 
+z
+" clip-path="url(#p2a6f2a0e7b)" style="fill: #533feb; stroke: #533feb; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 596.34 187.765788 
+Q 596.34 237.135372 596.34 284.827906 
+" clip-path="url(#p2a6f2a0e7b)" style="fill: none; stroke: #533feb; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 599.14 279.227906 
+L 596.34 284.827906 
+L 593.54 279.227906 
+z
+" clip-path="url(#p2a6f2a0e7b)" style="fill: #533feb; stroke: #533feb; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e2740" x="32.76" y="42.783045" transform="rotate(-0 32.76 42.783045)">What the agent can write</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e2740" x="267.12" y="42.783045" transform="rotate(-0 267.12 42.783045)">What the machine checks</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1e2740" x="512.64" y="42.783045" transform="rotate(-0 512.64 42.783045)">What comes out</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans Mono'; text-anchor: middle; fill: #1e2740" x="116.46" y="90.952944" transform="rotate(-0 116.46 90.952944)">lib.rs</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6a6d76" x="116.46" y="106.17643" transform="rotate(-0 116.46 106.17643)">the Rust function</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans Mono'; text-anchor: middle; fill: #1e2740" x="116.46" y="159.465808" transform="rotate(-0 116.46 159.465808)">Proof.lean</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6a6d76" x="116.46" y="175.021326" transform="rotate(-0 116.46 175.021326)">the proof</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans Mono'; text-anchor: middle; fill: #1e2740" x="116.46" y="228.310704" transform="rotate(-0 116.46 228.310704)">Spec.lean</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6a6d76" x="116.46" y="243.866221" transform="rotate(-0 116.46 243.866221)">what "correct" means</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e2740" x="361.98" y="90.620913" transform="rotate(-0 361.98 90.620913)">anneal-rustc-capture</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6a6d76" x="361.98" y="106.17643" transform="rotate(-0 361.98 106.17643)">fixed nightly rustc, emits MIR as Lean</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1e2740" x="361.98" y="178.106888" transform="rotate(-0 361.98 178.106888)">Lean 4.35.0 kernel + audit</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #6a6d76" transform="translate(277.083125 194.863273)">in a bwrap sandbox: rejects sorry,</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #6a6d76" transform="translate(279.987031 206.866007)">checks Proof against Spec + MIR</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans Mono'; text-anchor: middle; fill: #1e2740" x="596.34" y="146.664352" transform="rotate(-0 596.34 146.664352)">receipt.json</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #6a6d76" transform="translate(547.637656 163.088706)">status, spec digest,</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #6a6d76" transform="translate(524.761875 175.09144)">spec_warnings, assumptions</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 13.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="356.4" y="314.255924" transform="rotate(-0 356.4 314.255924)">Human review: read Spec.lean and the receipt's assumptions</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="356.4" y="333.600403" transform="rotate(-0 356.4 333.600403)">The kernel checks the code against the spec. Whether the spec says what you meant is on you.</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6a6d76" x="32.76" y="368.472358" transform="rotate(-0 32.76 368.472358)">Source: google/anneal README and THREAT_MODEL.md; runs on cargo-anneal 0.2.0-alpha.16</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2a6f2a0e7b">
+   <rect x="21.6" y="21.6" width="669.6" height="354.816"/>
+  </clipPath>
+ </defs>
+</svg>
