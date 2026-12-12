@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" font-family="Work Sans, Inter, sans-serif">
+<rect width="960" height="320" fill="#f0f0f0"/>
+<text x="30" y="40" font-size="20" font-weight="700" fill="#1e2740">First live run, night of December 4 to 5 (Istanbul time)</text>
+<rect x="200" y="132" width="525" height="36" fill="#533feb" fill-opacity="0.18"/>
+<text x="462.5" y="124" font-size="15" font-weight="600" fill="#1e2740" text-anchor="middle">15 min finding the cause</text>
+<line x1="60" y1="150" x2="885" y2="150" stroke="#1e2740" stroke-width="2"/>
+<circle cx="130" cy="150" r="7" fill="#533feb" stroke="#1e2740" stroke-width="2"/><text x="130" y="190" font-size="13" fill="#6a6d76" text-anchor="middle" >03:32</text>
+<circle cx="200" cy="150" r="7" fill="#533feb" stroke="#1e2740" stroke-width="2"/><text x="200" y="190" font-size="13" fill="#6a6d76" text-anchor="middle" dy="0">03:34</text>
+<circle cx="725" cy="150" r="7" fill="#533feb" stroke="#1e2740" stroke-width="2"/><text x="725" y="190" font-size="13" fill="#6a6d76" text-anchor="middle" >03:49</text>
+<circle cx="795" cy="150" r="7" fill="#533feb" stroke="#1e2740" stroke-width="2"/><text x="795" y="190" font-size="13" fill="#6a6d76" text-anchor="middle" dy="0">03:51</text>
+<circle cx="865" cy="150" r="7" fill="#533feb" stroke="#1e2740" stroke-width="2"/><text x="865" y="190" font-size="13" fill="#6a6d76" text-anchor="middle" >03:53</text>
+<text x="130" y="104" font-size="15" font-weight="600" fill="#1e2740" text-anchor="middle">Card marked Ready</text>
+<text x="735" y="104" font-size="15" font-weight="600" fill="#1e2740" text-anchor="end">Key fixed, retry</text>
+<text x="885" y="80" font-size="15" font-weight="600" fill="#1e2740" text-anchor="end">Merged, card done</text>
+<text x="200" y="222" font-size="15" font-weight="600" fill="#1e2740">Crash seen: 3 retries, then stopped</text>
+<text x="795" y="222" font-size="15" font-weight="600" fill="#1e2740" text-anchor="middle">PR opened</text>
+<text x="30" y="296" font-size="13" fill="#6a6d76">Source: timestamps of the setup chat for the run, converted to Istanbul time.</text>
+</svg>
