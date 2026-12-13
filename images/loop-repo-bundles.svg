@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" font-family="Work Sans, Inter, sans-serif">
+<rect width="960" height="440" fill="#f0f0f0"/>
+<text x="30" y="40" font-size="20" font-weight="700" fill="#1e2740">What goes into the input bundle</text>
+
+<text x="30" y="88" font-size="16" font-weight="700" fill="#1e2740">Before</text>
+<rect x="30" y="104" width="430" height="64" rx="6" fill="#6a6d76" fill-opacity="0.25" stroke="#1e2740" stroke-width="2"/>
+<text x="245" y="132" font-size="15" font-weight="600" fill="#1e2740" text-anchor="middle">Full history of main</text>
+<text x="245" y="154" font-size="13" fill="#1e2740" text-anchor="middle">every commit, fetched into the bundle</text>
+<line x1="245" y1="168" x2="245" y2="196" stroke="#1e2740" stroke-width="2"/>
+<polygon points="239,194 251,194 245,203" fill="#1e2740"/>
+<rect x="30" y="206" width="430" height="50" rx="6" fill="#ffffff" stroke="#1e2740" stroke-width="2"/>
+<text x="245" y="227" font-size="14" fill="#1e2740" text-anchor="middle">Size check: hardcoded 50 MiB limit</text>
+<text x="245" y="247" font-size="13" fill="#6a6d76" text-anchor="middle">over the limit: crash, 3 automatic retries</text>
+<text x="245" y="284" font-size="14" font-weight="600" fill="#1e2740" text-anchor="middle">Client monorepo bundle: over 50 MiB</text>
+<text x="245" y="304" font-size="13" fill="#6a6d76" text-anchor="middle">job dies before the writer starts</text>
+
+<text x="500" y="88" font-size="16" font-weight="700" fill="#1e2740">After</text>
+<rect x="500" y="104" width="430" height="64" rx="6" fill="#533feb" fill-opacity="0.18" stroke="#1e2740" stroke-width="2"/>
+<text x="715" y="132" font-size="15" font-weight="600" fill="#1e2740" text-anchor="middle">Tip of the default branch</text>
+<text x="715" y="154" font-size="13" fill="#1e2740" text-anchor="middle">depth 1, one branch, no tags</text>
+<line x1="715" y1="168" x2="715" y2="196" stroke="#1e2740" stroke-width="2"/>
+<polygon points="709,194 721,194 715,203" fill="#1e2740"/>
+<rect x="500" y="206" width="430" height="50" rx="6" fill="#ffffff" stroke="#1e2740" stroke-width="2"/>
+<text x="715" y="227" font-size="14" fill="#1e2740" text-anchor="middle">Size check: configurable limit</text>
+<text x="715" y="247" font-size="13" fill="#6a6d76" text-anchor="middle">200 MiB by default, 512 MiB at most</text>
+<text x="715" y="284" font-size="14" font-weight="600" fill="#1e2740" text-anchor="middle">Over the limit: no automatic retries</text>
+<text x="715" y="304" font-size="13" fill="#6a6d76" text-anchor="middle">card goes to needs attention, reason names size and limit</text>
+
+<line x1="30" y1="340" x2="930" y2="340" stroke="#6a6d76" stroke-width="1" stroke-opacity="0.4"/>
+<text x="30" y="370" font-size="14" fill="#1e2740">Writer: seeds .git/shallow with the base commit, then commits on top of it. The result bundle carries only the new commits.</text>
+<text x="30" y="394" font-size="14" fill="#1e2740">Publisher: fetches the full default branch again before pushing, so the full history stays outside the job.</text>
+<text x="30" y="424" font-size="13" fill="#6a6d76">Source: the bundle hotfix merged on December 11, 2026.</text>
+</svg>
