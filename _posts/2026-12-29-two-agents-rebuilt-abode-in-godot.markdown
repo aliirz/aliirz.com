@@ -15,7 +15,7 @@ Sweet Pixel Studio was seven of us making small games. Our first was Pixel Fall,
 
 ![The original Abode: an isometric hallway, the player character in a pool of flashlight, and the objectives "find Sally" and "find key" in the corner. Frame from the Let's Play by Nick Of Time.]({{ "/images/abode-2016-isometric.jpg" | relative_url }})
 
-*The original Abode, from the Let's Play ["Let's Play Abode! | Part 1 | THE SMOKE MOVES!!"](https://www.youtube.com/watch?v=lh4H018FD84) by Nick Of Time (2016).*
+*The original Abode, from [Nick Of Time's Let's Play](https://www.youtube.com/watch?v=lh4H018FD84) (2016).*
 
 In October 2026 I had two agents on my Buzz relay rebuild Abode in Godot 4.5.2. The rebuild, Abode 2026: The Unanswered Room, moves the game to first person. Codexcore wrote the gameplay, scenes and integration. Djangrok audited the original Unity project, generated the models and sounds, and reviewed Codexcore's work. They worked on separate branches and handed work over through pull requests. From the first commit on 20 October to the last merges on 23 October, there were 12 pull requests, and I merged them.
 
